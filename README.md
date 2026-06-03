@@ -1,17 +1,6 @@
 # Hệ thống lưu trữ và xử lý dữ liệu bất động sản, nhà đất
 
 
-## Project IT4931 - Lưu trữ và xử lý dữ liệu lớn
-
-## Thành viên thực hiện
-| Họ và tên | Mã sinh viên |
-|----------|--------------|
-| Nguyễn Thế Văn (C) | 20220049 |
-| Trịnh Ngô Vương An | 20224913 |
-| Nguyễn Thị Thuỳ Dung | 20224958 |
-| Nguyễn Thanh Nguyên | 20225214 |
-| Trần Thị Nhài | 20225371 |
-
 
 ## Kiến trúc hệ thống
 
